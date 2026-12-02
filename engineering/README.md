@@ -32,3 +32,5 @@ Validate untrusted input at boundaries. Check authentication and authorization o
 Use main and short feature/fix/docs/chore branches; Conventional Commits; small reviewed PRs and squash by default. PRs state architecture/design impact, tests, security, breaking changes and limits. CI starts with read-only tokens, verified full action SHAs, no secrets exposed to fork PRs, and meaningful checks. Do not combine validation and deployment permissions. Releases use SemVer, changelogs and migration notes; tag only working releases and verify any artifact before publication.
 
 **Definition of done:** acceptance criteria evidenced, build and appropriate tests run, security/privacy/licensing considered, docs and contracts updated, review notes addressed, and remaining limitations explicit. A prototype or planned feature is not a production capability.
+
+For entry-page design, screenshots, example verification and the maintainer/reviewer/QA handoff, apply the [documentation standard](documentation.md).
